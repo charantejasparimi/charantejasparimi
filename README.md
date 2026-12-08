@@ -14,11 +14,11 @@ I'm the builder of **[upfound.in](https://upfound.in)**, an AI-powered startup p
 
 ## 🔥 What I Do
 
-- 🤖 **AI & LLMs:** RAG, GraphRAG, hybrid (keyword + vector) retrieval, LLM agents with tool calling, LLM-based entity extraction, LangChain, OpenAI SDK, ChromaDB, ArangoDB
+- 🤖 **AI & LLMs:** RAG, GraphRAG, hybrid (keyword + vector) retrieval, LLM agents with tool calling (LangGraph), LLM-based entity extraction, LangChain, OpenAI SDK, ChromaDB, ArangoDB
 - 🛠️ **Backend:** FastAPI, Django, Node.js/Express, REST and GraphQL APIs, Celery, RabbitMQ, microservices, OAuth
 - 💻 **Frontend:** React, TypeScript, Redux, TanStack Query, Tailwind CSS
 - 🗄️ **Data:** PostgreSQL, MongoDB, Redis, SQL
-- ☁️ **Cloud & DevOps:** AWS, Docker, Jenkins CI/CD, Git
+- ☁️ **Cloud & DevOps:** AWS, Docker, Jenkins CI/CD, Grafana, Git
 - 🧪 **Testing:** Jest, React Testing Library, pytest
 
 ---
@@ -29,6 +29,7 @@ I'm the builder of **[upfound.in](https://upfound.in)**, an AI-powered startup p
 |---|---|---|
 | **[Upfound](https://upfound.in)** | AI-powered hiring and networking platform I built and launched end to end: AI candidate scoring and job matching with guardrails, real-time chat, job applications. 2.5K+ signups. | React, TypeScript, Redux, Tailwind, Node.js, Prisma, PostgreSQL, AWS |
 | **GraphRAG platform (Saptang Labs)** | Document intelligence over 2K+ documents (PDF, DOCX, XLSX, TXT): hybrid retrieval, LLM entity and relationship extraction into a graph, answers combining graph and vector context. | FastAPI, LangChain, ChromaDB, ArangoDB |
+| **[Incident Investigator](https://github.com/charantejasparimi/Agentic-RAG-Incident-Investigator)** | Agentic RAG on-call assistant: when a Jenkins build or Grafana alert fails, it picks read-only checks (Jenkins, Docker, Loki, Prometheus, git), retrieves runbooks with hybrid pgvector and full-text search, and writes a root-cause report where every claim cites a log quote that code verifies. Found 17/17 root causes in all 3 runs vs 14/17 for single-shot RAG on a 17-scenario synthetic benchmark. | LangGraph, FastAPI, Celery, PostgreSQL, pgvector, Docker |
 | **[Plant Disease Detection + AI Chatbot](https://github.com/charantejasparimi/Plant_Disease_Detection)** | Upload a leaf image and get the disease prediction with treatment advice, plus a RAG chatbot for follow-up questions. ResNet18, AlexNet and VGG19 benchmarked on PlantVillage (95.68% accuracy). | React, FastAPI, Python, CNNs, RAG |
 
 ---
