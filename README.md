@@ -6,7 +6,7 @@
 
 ## About Me
 
-Full-stack engineer based in **Chennai, India**, working as a **Junior Software Engineer at [Saptang Labs](https://www.linkedin.com/in/charantejasparimi/)**. I build AI-powered products end to end: **Python/FastAPI** and **Node.js** backends, **React/TypeScript** frontends, and **LLM features** such as **RAG pipelines** and **agents**.
+Full-stack AI Engineer based in **Chennai, India**, working as a **Junior Software Engineer at [Saptang Labs](https://www.linkedin.com/in/charantejasparimi/)**. I build AI-powered products end to end: **Python/FastAPI** and **Node.js** backends, **React/TypeScript** frontends, and **LLM features** such as **RAG pipelines** and **agents**.
 
 I'm the builder of **[upfound.in](https://upfound.in)**, an AI-powered startup platform with **2.5K+ signups**, and I published research on plant disease detection with CNNs (IC4S 2024).
 
